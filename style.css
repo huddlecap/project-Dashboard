@@ -119,7 +119,7 @@ header.header {
   font-size: 1.2rem;
 }
 
-/* --- Bottom Row --- */
+/* --- Bottom Row ---- */
 .header-bottom {
   display: flex;
   justify-content: space-between;
